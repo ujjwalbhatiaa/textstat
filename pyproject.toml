@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "textstat"
+version = "1.0.0"
+description = "Word, line, character, sentence and paragraph counts for text files, with reading-time estimates — stdlib only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ujjwal Bhatia" }]
+
+[project.scripts]
+textstat = "textstat:main"
+
+[tool.setuptools.packages.find]
+include = ["textstat*"]
